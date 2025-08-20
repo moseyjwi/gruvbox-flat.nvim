@@ -1,0 +1,2 @@
+; extends
+"function" @keyword.function
